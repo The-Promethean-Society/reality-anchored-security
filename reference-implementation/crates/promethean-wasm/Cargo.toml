@@ -1,0 +1,10 @@
+[package]
+name = "promethean-wasm"
+version.workspace = true
+edition.workspace = true
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+promethean-chain = { path = "../promethean-chain" }
+promethean-net = { path = "../promethean-net" }
+postcard.workspace = true

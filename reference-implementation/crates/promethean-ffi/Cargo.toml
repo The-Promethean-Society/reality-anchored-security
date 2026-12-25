@@ -1,0 +1,11 @@
+[package]
+name = "promethean-ffi"
+version.workspace = true
+edition.workspace = true
+[lib]
+crate-type = ["staticlib", "cdylib", "rlib"]
+[dependencies]
+promethean-chain = { path = "../promethean-chain" }
+promethean-net = { path = "../promethean-net" }
+promethean-enclave = { path = "../promethean-enclave" }
+postcard.workspace = true

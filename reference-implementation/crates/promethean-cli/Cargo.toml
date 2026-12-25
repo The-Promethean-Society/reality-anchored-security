@@ -1,0 +1,10 @@
+[package]
+name = "promethean-cli"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+promethean-chain = { path = "../promethean-chain" }
+promethean-net = { path = "../promethean-net" }
+promethean-enclave = { path = "../promethean-enclave" }
+sha2.workspace = true
+postcard.workspace = true
