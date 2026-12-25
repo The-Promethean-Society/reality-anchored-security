@@ -1,0 +1,10 @@
+[package]
+name = "promethean-net"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+promethean-chain = { path = "../promethean-chain" }
+sha2.workspace = true
+ed25519-dalek.workspace = true
+serde.workspace = true
+postcard.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "promethean-enclave"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+promethean-chain = { path = "../promethean-chain" }
+promethean-net = { path = "../promethean-net" }
+sha2.workspace = true
+ed25519-dalek.workspace = true
